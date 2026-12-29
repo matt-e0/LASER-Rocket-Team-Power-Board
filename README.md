@@ -4,7 +4,7 @@
 Repo for the avionics power board of Liverpool High-Power Rocketry team, designed for the PL-27 rocket.
 
 <p align="center">
-  <img src="doc/PowerBoardPCB.png" width="500"/>
+  <img src="resources/PowerBoardPCB.png" width="500"/>
   <br/>
   <em>Altium 3D view of PCB - Front</em>
 </p>
